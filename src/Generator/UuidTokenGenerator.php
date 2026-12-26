@@ -14,6 +14,6 @@ class UuidTokenGenerator implements RequestTokenGeneratorInterface
 
     public function generate(): string
     {
-        return $this->factory->create()->__toString();
+        return (string) $this->factory->create();
     }
 }
